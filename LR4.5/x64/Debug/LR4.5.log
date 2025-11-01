@@ -1,0 +1,3 @@
+﻿  LR4.5.cpp
+C:\Users\pozzi\source\repos\LR4.5\LR4.5\LR4.5.cpp(30,1): error C4700: uninitialized local variable 'x' used
+C:\Users\pozzi\source\repos\LR4.5\LR4.5\LR4.5.cpp(30,1): error C4700: uninitialized local variable 'y' used
