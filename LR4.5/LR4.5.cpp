@@ -14,13 +14,11 @@ using namespace std;
 int main()
 {
     // Вхідні координати точки та кіл
-    double x, y, a, b, R;
+    double x, y, R;
 
     srand((unsigned) time(NULL));
 
     // Задання параметрів кіл
-    cout << "a = "; cin >> a;
-    cout << "b = "; cin >> b;
     cout << "R = "; cin >> R;
 
     for (int p = 0; p < 10; p++)
@@ -28,9 +26,7 @@ int main()
         cout << "x = "; cin >> x;
         cout << "y = "; cin >> y;
 
-        if ((pow(x - a, 2) + pow(y - b, 2) <= pow(R, 2) && y > x)
-            ||
-            (pow(x + a, 2) + pow(y + b, 2) <= pow(R, 2) && y < x))
+        if ( ((pow(x - R, 2) + pow(y - R, 2) <= R * R) && (y <= x)) || ((pow(x + R, 2) + pow(y + R, 2) <= R * R) && (y >= x)) )
             cout << "Yes" << endl;
         else
             cout << "No" << endl;
@@ -43,11 +39,9 @@ int main()
         x = 4. * R * rand() / RAND_MAX - 2;
         y = 4. * R * rand() / RAND_MAX - 2;
 
-        if ((pow(x - a, 2) + pow(y - b, 2) <= pow(R, 2) && y > x)
-            ||
-            (pow(x + a, 2) + pow(y + b, 2) <= pow(R, 2) && y < x))
+        if ( ((pow(x - R, 2) + pow(y - R, 2) <= R * R) && (y <= x)) || ((pow(x + R, 2) + pow(y + R, 2) <= R * R) && (y >= x)) )
         {
-            cout << "X= " << x << setw(4) << "Y= " << y << endl; // Показує координати
+            cout << "X=" << x << setw(4) << "Y=" << y << endl; // Показує координати
             cout << "Yes" << endl;
         }
         else 
